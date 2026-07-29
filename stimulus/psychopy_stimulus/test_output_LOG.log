@@ -1,0 +1,24 @@
+MonitorDistance=99cm
+MonitorWidth=30cm
+PixelWidth=1920
+PixelHeight=1200
+Total_Trials: 3
+Planned_TRs_Total: 30
+Coordinates patch: (1.75, 0)
+Dimension patch: (1.07, 2.1)
+Experimental_Sequence: Right,Right,Right
+3.6699 	DATA 	Keypress: 5
+0.0000 	DATA 	StartOfRun test_output_LOG
+0.0000 	DATA 	TR 1
+1.1070 	DATA 	Keypress: 5
+1.1071 	DATA 	TR 2
+2.0072 	DATA 	Keypress: 5
+2.0073 	DATA 	TR 3
+3.0737 	DATA 	Keypress: 5
+3.0738 	DATA 	TR 4
+4.0404 	DATA 	Keypress: 5
+4.0404 	DATA 	TR 5
+67.2170 	DATA 	Keypress: escape
+73.2628 	DATA 	Mouse: Right button down, pos=(1537,738)
+73.3134 	DATA 	Mouse:  Right button up, pos=(1537,738)
+74.9628 	DATA 	Keypress: q

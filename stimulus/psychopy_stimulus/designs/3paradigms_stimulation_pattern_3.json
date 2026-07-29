@@ -1,0 +1,62 @@
+[
+  {
+    "paradigm": "apparent_motion",
+    "condition": "illusion",
+    "jitter": 0
+  },
+  {
+    "paradigm": "watercolor",
+    "condition": "illusion",
+    "jitter": 1
+  },
+  {
+    "paradigm": "watercolor",
+    "condition": "control",
+    "jitter": 2
+  },
+  {
+    "paradigm": "apparent_motion",
+    "condition": "control",
+    "jitter": 1
+  },
+  {
+    "paradigm": "kanizsa",
+    "condition": "illusion",
+    "jitter": 2
+  },
+  {
+    "paradigm": "apparent_motion",
+    "condition": "control",
+    "jitter": 2
+  },
+  {
+    "paradigm": "kanizsa",
+    "condition": "control",
+    "jitter": 0
+  },
+  {
+    "paradigm": "watercolor",
+    "condition": "illusion",
+    "jitter": 2
+  },
+  {
+    "paradigm": "kanizsa",
+    "condition": "illusion",
+    "jitter": 0
+  },
+  {
+    "paradigm": "watercolor",
+    "condition": "control",
+    "jitter": 0
+  },
+  {
+    "paradigm": "kanizsa",
+    "condition": "control",
+    "jitter": 1
+  },
+  {
+    "paradigm": "apparent_motion",
+    "condition": "illusion",
+    "jitter": 1
+  }
+]

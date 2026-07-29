@@ -1,0 +1,225 @@
+MonitorDistance=99cm
+MonitorWidth=30cm
+PixelWidth=1920.0
+PixelHeight=1200.0
+4.8789 	INFO 	Loaded monitor calibration from ['2021_02_08 11:39']
+5.5757 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, args=UNKNOWN, autoLog=True, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0.4, 0.4, 0.4]), colorSpace='rgb', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001D8ABBB1F60>, gamma=None, gammaErrorPolicy='raise', kwargs=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x000001D8AF7B32B0>, multiSample=False, name='window1', numSamples=2, pos=[320.0, 120.0], screen=0, size=array([1920, 1200]), stencilBits=0, stereo=False, units='deg', useFBO=False, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+5.5758 	EXP 	window1: mouseVisible = True
+5.6277 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([255., 255., 255.]), text=str(...), units='deg', win=Window(...), wrapWidth=15.0)
+2.6075 	DATA 	Mouse: Left button down, pos=(1639,302)
+2.6634 	DATA 	Mouse:  Left button up, pos=(1639,302)
+3.6154 	DATA 	Keypress: 5
+0.0000 	DATA 	StartOfRun sub-0x_ses-0x_run-0x
+0.0000 	DATA 	TR 1 | TR1 1 | TR2 0
+0.0000 	DATA 	REST_START 0.000 | duration 3 in TR
+0.5611 	DATA 	Keypress: 5
+0.5611 	DATA 	TR 2 | TR1 1 | TR2 1
+1.0774 	DATA 	Keypress: 5
+1.0774 	DATA 	TR 3 | TR1 2 | TR2 1
+1.5444 	DATA 	Keypress: 5
+1.5444 	DATA 	TR 4 | TR1 2 | TR2 2
+2.0448 	DATA 	Keypress: 5
+2.0448 	DATA 	TR 5 | TR1 3 | TR2 2
+2.5452 	DATA 	Keypress: 5
+2.5453 	DATA 	TR 6 | TR1 3 | TR2 3
+3.4125 	DATA 	Keypress: 5
+3.4126 	DATA 	TR 7 | TR1 4 | TR2 3
+3.4291 	DATA 	BLOCK_START 3.429 | apparent_motion | illusion
+3.9462 	DATA 	ATTENTION_TARGET_ONSET 3.929
+5.9497 	DATA 	ATTENTION_TARGET_MISSED 5.929
+8.1837 	DATA 	ATTENTION_TARGET_ONSET 8.167
+10.1855 	DATA 	ATTENTION_TARGET_MISSED 10.167
+11.3031 	DATA 	ATTENTION_TARGET_ONSET 11.286
+13.3035 	DATA 	ATTENTION_TARGET_MISSED 13.286
+16.4060 	DATA 	ATTENTION_TARGET_ONSET 16.389
+17.2741 	DATA 	Mouse: Left button down, pos=(1266,455)
+17.3412 	DATA 	Mouse:  Left button up, pos=(1266,455)
+18.4206 	DATA 	ATTENTION_TARGET_MISSED 18.389
+21.0065 	DATA 	ATTENTION_TARGET_ONSET 20.990
+23.0113 	DATA 	ATTENTION_TARGET_MISSED 22.990
+25.3269 	DATA 	ATTENTION_TARGET_ONSET 25.311
+26.1031 	DATA 	Mouse: Left button down, pos=(1460,406)
+26.1792 	DATA 	Mouse:  Left button up, pos=(1460,406)
+26.6784 	DATA 	Keypress: 5
+26.6787 	DATA 	TR 8 | TR1 4 | TR2 4
+27.2948 	DATA 	Keypress: 5
+27.2949 	DATA 	TR 9 | TR1 5 | TR2 4
+27.3281 	DATA 	ATTENTION_TARGET_MISSED 27.311
+27.5997 	DATA 	Keypress: 5
+27.5998 	DATA 	TR 10 | TR1 5 | TR2 5
+27.9043 	DATA 	Keypress: 5
+27.9044 	DATA 	TR 11 | TR1 6 | TR2 5
+28.2002 	DATA 	Keypress: 5
+28.2002 	DATA 	TR 12 | TR1 6 | TR2 6
+28.5172 	DATA 	Keypress: 5
+28.5173 	DATA 	TR 13 | TR1 7 | TR2 6
+28.8675 	DATA 	Keypress: 5
+28.8675 	DATA 	TR 14 | TR1 7 | TR2 7
+29.1844 	DATA 	Keypress: 5
+29.1844 	DATA 	TR 15 | TR1 8 | TR2 7
+29.7183 	DATA 	Keypress: 5
+29.7183 	DATA 	TR 16 | TR1 8 | TR2 8
+29.9847 	DATA 	Keypress: 5
+29.9848 	DATA 	TR 17 | TR1 9 | TR2 8
+30.2521 	DATA 	Keypress: 5
+30.2522 	DATA 	TR 18 | TR1 9 | TR2 9
+30.5522 	DATA 	Keypress: 5
+30.5523 	DATA 	TR 19 | TR1 10 | TR2 9
+30.5689 	DATA 	REST_START 30.569 | duration with jitter 1 is 9 in TR
+30.5689 	DATA 	REST_START 30.569 | duration 9 in TR
+30.8191 	DATA 	Keypress: 5
+30.8191 	DATA 	TR 20 | TR1 10 | TR2 10
+31.0188 	DATA 	ATTENTION_TARGET_ONSET 31.003
+31.7021 	DATA 	Keypress: 5
+31.7021 	DATA 	TR 21 | TR1 11 | TR2 10
+32.0190 	DATA 	Keypress: 5
+32.0191 	DATA 	TR 22 | TR1 11 | TR2 11
+32.3200 	DATA 	Keypress: 5
+32.3201 	DATA 	TR 23 | TR1 12 | TR2 11
+32.5540 	DATA 	Keypress: 5
+32.5541 	DATA 	TR 24 | TR1 12 | TR2 12
+32.9199 	DATA 	Keypress: 5
+32.9200 	DATA 	TR 25 | TR1 13 | TR2 12
+33.0197 	DATA 	ATTENTION_TARGET_MISSED 33.003
+33.2867 	DATA 	Keypress: 5
+33.2867 	DATA 	TR 26 | TR1 13 | TR2 13
+33.5036 	DATA 	Keypress: 5
+33.5037 	DATA 	TR 27 | TR1 14 | TR2 13
+33.7538 	DATA 	Keypress: 5
+33.7538 	DATA 	TR 28 | TR1 14 | TR2 14
+34.0207 	DATA 	Keypress: 5
+34.0208 	DATA 	TR 29 | TR1 15 | TR2 14
+34.3042 	DATA 	Keypress: 5
+34.3043 	DATA 	TR 30 | TR1 15 | TR2 15
+34.8211 	DATA 	Keypress: 5
+34.8212 	DATA 	TR 31 | TR1 16 | TR2 15
+35.1214 	DATA 	Keypress: 5
+35.1214 	DATA 	TR 32 | TR1 16 | TR2 16
+35.5384 	DATA 	Keypress: 5
+35.5384 	DATA 	TR 33 | TR1 17 | TR2 16
+35.5716 	DATA 	ATTENTION_TARGET_ONSET 35.555
+35.9720 	DATA 	Keypress: 5
+35.9721 	DATA 	TR 34 | TR1 17 | TR2 17
+36.8061 	DATA 	Keypress: 5
+36.8062 	DATA 	TR 35 | TR1 18 | TR2 17
+37.2065 	DATA 	Keypress: 5
+37.2065 	DATA 	TR 36 | TR1 18 | TR2 18
+37.5732 	DATA 	ATTENTION_TARGET_MISSED 37.555
+37.6068 	DATA 	Keypress: 5
+37.6069 	DATA 	TR 37 | TR1 19 | TR2 18
+37.6233 	DATA 	BLOCK_START 37.623 | watercolor | control
+38.0243 	DATA 	Keypress: 5
+38.0262 	DATA 	TR 38 | TR1 19 | TR2 19
+39.2751 	DATA 	ATTENTION_TARGET_ONSET 39.258
+41.2774 	DATA 	ATTENTION_TARGET_MISSED 41.258
+45.1924 	DATA 	ATTENTION_TARGET_ONSET 45.178
+47.2002 	DATA 	ATTENTION_TARGET_MISSED 47.178
+48.7133 	DATA 	ATTENTION_TARGET_ONSET 48.697
+50.7312 	DATA 	ATTENTION_TARGET_MISSED 50.697
+53.8005 	DATA 	ATTENTION_TARGET_ONSET 53.784
+55.8018 	DATA 	ATTENTION_TARGET_MISSED 55.784
+58.6752 	DATA 	ATTENTION_TARGET_ONSET 58.659
+60.6772 	DATA 	ATTENTION_TARGET_MISSED 60.659
+65.2257 	DATA 	ATTENTION_TARGET_ONSET 65.209
+67.2272 	DATA 	ATTENTION_TARGET_MISSED 67.209
+69.2165 	DATA 	ATTENTION_TARGET_ONSET 69.200
+71.2184 	DATA 	ATTENTION_TARGET_MISSED 71.200
+72.3874 	DATA 	ATTENTION_TARGET_ONSET 72.371
+74.3892 	DATA 	ATTENTION_TARGET_MISSED 74.371
+75.8862 	DATA 	ATTENTION_TARGET_ONSET 75.869
+77.8858 	DATA 	ATTENTION_TARGET_MISSED 77.869
+80.1708 	DATA 	ATTENTION_TARGET_ONSET 80.154
+82.1722 	DATA 	ATTENTION_TARGET_MISSED 82.154
+83.6574 	DATA 	ATTENTION_TARGET_ONSET 83.641
+85.6587 	DATA 	ATTENTION_TARGET_MISSED 85.641
+88.0811 	DATA 	Mouse: Left button down, pos=(1063,357)
+88.1816 	DATA 	Mouse:  Left button up, pos=(1063,357)
+90.1499 	DATA 	Keypress: 5
+90.1499 	DATA 	TR 39 | TR1 20 | TR2 19
+90.3464 	DATA 	Keypress: 5
+90.3508 	DATA 	TR 40 | TR1 20 | TR2 20
+90.3842 	DATA 	ATTENTION_TARGET_ONSET 90.368
+90.5293 	DATA 	Keypress: 5
+90.5344 	DATA 	TR 41 | TR1 21 | TR2 20
+90.7129 	DATA 	Keypress: 5
+90.7180 	DATA 	TR 42 | TR1 21 | TR2 21
+90.8964 	DATA 	Keypress: 5
+90.9016 	DATA 	TR 43 | TR1 22 | TR2 21
+91.1009 	DATA 	Keypress: 5
+91.1010 	DATA 	TR 44 | TR1 22 | TR2 22
+91.3176 	DATA 	Keypress: 5
+91.3176 	DATA 	TR 45 | TR1 23 | TR2 22
+91.6679 	DATA 	Keypress: 5
+91.6679 	DATA 	TR 46 | TR1 23 | TR2 23
+91.9344 	DATA 	Keypress: 5
+91.9345 	DATA 	TR 47 | TR1 24 | TR2 23
+92.2813 	DATA 	Keypress: 5
+92.2860 	DATA 	TR 48 | TR1 24 | TR2 24
+92.3861 	DATA 	ATTENTION_TARGET_MISSED 92.368
+92.5317 	DATA 	Keypress: 5
+92.5365 	DATA 	TR 49 | TR1 25 | TR2 24
+92.5535 	DATA 	REST_START 92.553 | duration with jitter 0 is 8 in TR
+92.5535 	DATA 	REST_START 92.553 | duration 8 in TR
+92.7538 	DATA 	Keypress: 5
+92.7541 	DATA 	TR 50 | TR1 25 | TR2 25
+93.0023 	DATA 	Keypress: 5
+93.0024 	DATA 	TR 51 | TR1 26 | TR2 25
+93.3858 	DATA 	Keypress: 5
+93.3858 	DATA 	TR 52 | TR1 26 | TR2 26
+93.7526 	DATA 	Keypress: 5
+93.7527 	DATA 	TR 53 | TR1 27 | TR2 26
+94.1196 	DATA 	Keypress: 5
+94.1197 	DATA 	TR 54 | TR1 27 | TR2 27
+94.4866 	DATA 	Keypress: 5
+94.4866 	DATA 	TR 55 | TR1 28 | TR2 27
+94.8702 	DATA 	Keypress: 5
+94.8703 	DATA 	TR 56 | TR1 28 | TR2 28
+95.2538 	DATA 	Keypress: 5
+95.2538 	DATA 	TR 57 | TR1 29 | TR2 28
+95.6208 	DATA 	Keypress: 5
+95.6208 	DATA 	TR 58 | TR1 29 | TR2 29
+95.9876 	DATA 	Keypress: 5
+95.9876 	DATA 	TR 59 | TR1 30 | TR2 29
+96.3547 	DATA 	Keypress: 5
+96.3548 	DATA 	TR 60 | TR1 30 | TR2 30
+96.6382 	DATA 	Keypress: 5
+96.6382 	DATA 	TR 61 | TR1 31 | TR2 30
+96.8883 	DATA 	ATTENTION_TARGET_ONSET 96.872
+96.9718 	DATA 	Keypress: 5
+96.9719 	DATA 	TR 62 | TR1 31 | TR2 31
+97.3053 	DATA 	Keypress: 5
+97.3054 	DATA 	TR 63 | TR1 32 | TR2 31
+97.6056 	DATA 	Keypress: 5
+97.6057 	DATA 	TR 64 | TR1 32 | TR2 32
+97.9225 	DATA 	Keypress: 5
+97.9226 	DATA 	TR 65 | TR1 33 | TR2 32
+97.9391 	DATA 	BLOCK_START 97.939 | kanizsa | control
+98.2060 	DATA 	Keypress: 5
+98.2061 	DATA 	TR 66 | TR1 33 | TR2 33
+98.8898 	DATA 	ATTENTION_TARGET_MISSED 98.872
+102.0101 	DATA 	ATTENTION_TARGET_ONSET 101.994
+104.0120 	DATA 	ATTENTION_TARGET_MISSED 103.994
+107.3499 	DATA 	ATTENTION_TARGET_ONSET 107.330
+109.3612 	DATA 	ATTENTION_TARGET_MISSED 109.330
+110.8173 	DATA 	ATTENTION_TARGET_ONSET 110.801
+112.8308 	DATA 	ATTENTION_TARGET_MISSED 112.801
+116.3011 	DATA 	ATTENTION_TARGET_ONSET 116.284
+118.3067 	DATA 	ATTENTION_TARGET_MISSED 118.284
+121.0373 	DATA 	ATTENTION_TARGET_ONSET 121.020
+123.0410 	DATA 	ATTENTION_TARGET_MISSED 123.020
+126.9289 	DATA 	ATTENTION_TARGET_ONSET 126.912
+128.9300 	DATA 	ATTENTION_TARGET_MISSED 128.912
+129.4186 	DATA 	Mouse: Left button down, pos=(1355,788)
+129.4960 	DATA 	Mouse:  Left button up, pos=(1355,788)
+130.1788 	DATA 	ATTENTION_TARGET_ONSET 130.162
+130.4292 	DATA 	Keypress: escape
+130.4721 	EXP 	window1: mouseVisible = True
+MonitorDistance=99cm
+MonitorWidth=30cm
+PixelWidth=1920.0
+PixelHeight=1200.0
+4.5415 	INFO 	Loaded monitor calibration from ['2021_02_08 11:39']
+5.3393 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, args=UNKNOWN, autoLog=True, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0.4, 0.4, 0.4]), colorSpace='rgb', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000020DACCEAE80>, gamma=None, gammaErrorPolicy='raise', kwargs=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000020DAF923208>, multiSample=False, name='window1', numSamples=2, pos=[0.0, 0.0], screen=0, size=array([1920, 1200]), stencilBits=0, stereo=False, units='deg', useFBO=False, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+5.3394 	EXP 	window1: mouseVisible = True
+5.3951 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([255., 255., 255.]), text=str(...), units='deg', win=Window(...), wrapWidth=15.0)
+5.4176 	EXP 	window1: mouseVisible = True
